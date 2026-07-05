@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Diet Planner</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <div class="logo">
+            🥗
+        </div>
+
+        <h1>AI Diet Planner</h1>
+
+        <p class="subtitle">
+            Get your personalized healthy Indian diet plan powered by AI.
+        </p>
+
+        <form action="/generate" method="POST">
+
+            <div class="input-group">
+                <label>👤 Full Name</label>
+                <input type="text" name="name" placeholder="Enter your name" required>
+            </div>
+
+            <div class="row">
+
+                <div class="input-group">
+                    <label>🎂 Age</label>
+                    <input type="number" name="age" placeholder="Age" required>
+                </div>
+
+                <div class="input-group">
+                    <label>⚖ Weight (kg)</label>
+                    <input type="number" name="weight" placeholder="Weight" required>
+                </div>
+
+            </div>
+
+            <div class="row">
+
+                <div class="input-group">
+                    <label>📏 Height (cm)</label>
+                    <input type="number" name="height" placeholder="Height" required>
+                </div>
+
+                <div class="input-group">
+                    <label>🎯 Goal</label>
+                    <select name="goal">
+                        <option>Weight Loss</option>
+                        <option>Weight Gain</option>
+                        <option>Maintain Weight</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>🥗 Food Preference</label>
+
+                <select name="food">
+                    <option>Vegetarian</option>
+                    <option>Non Vegetarian</option>
+                    <option>Vegan</option>
+                </select>
+
+            </div>
+
+            <button type="submit">
+                🚀 Generate Diet Plan
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>
